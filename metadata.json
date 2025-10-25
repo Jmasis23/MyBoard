@@ -1,0 +1,5 @@
+{
+  "name": "Kanban Task Board",
+  "description": "A dynamic, Trello-like task tracking application built with React and Tailwind CSS. Users can create lists, add tasks, and move them seamlessly between columns using drag-and-drop functionality to manage their workflows efficiently.",
+  "requestFramePermissions": []
+}
